@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+url_shortener.db
+.coverage
+*.egg-info/
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Python caches/build artifacts
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+dist/
+build/
+site/
+
+# Test outputs
+htmlcov/
+coverage.xml
+
+# Local environment files
+.env
+.env.*
+
+# Runtime logs and local DB variants
+*.log
+*.sqlite
+*.sqlite3
+*.db
